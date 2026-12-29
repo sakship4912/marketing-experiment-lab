@@ -1,0 +1,386 @@
+{
+  "randomisation": {
+    "customers": 64000,
+    "group_sizes": {
+      "womens": 21387,
+      "mens": 21307,
+      "none": 21306
+    },
+    "p_values": {
+      "group_sizes": 0.9037,
+      "new_customer": 0.9339,
+      "bought_mens": 0.6717,
+      "bought_womens": 0.7289,
+      "area": 0.5795,
+      "channel": 0.458
+    },
+    "largest_standardised_gap": 0.0076
+  },
+  "campaign": [
+    {
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 21307,
+      "control_customers": 21306,
+      "sent_mean": 0.18275684047496127,
+      "control_mean": 0.10616727682343002,
+      "lift": 0.07658956365153125,
+      "ci_low": 0.06995330808373154,
+      "ci_high": 0.08322674127411137,
+      "p_value": 5.685165482802317e-112,
+      "p_adjusted": 3.41109928968139e-111,
+      "significant": true
+    },
+    {
+      "email": "mens",
+      "metric": "conversion",
+      "sent_customers": 21307,
+      "control_customers": 21306,
+      "sent_mean": 0.01253109306800582,
+      "control_mean": 0.005726086548390125,
+      "lift": 0.006805006519615695,
+      "ci_low": 0.005014344671481532,
+      "ci_high": 0.008640723396917826,
+      "p_value": 1.5232235005955427e-13,
+      "p_adjusted": 6.092894002382171e-13,
+      "significant": true
+    },
+    {
+      "email": "mens",
+      "metric": "spend",
+      "sent_customers": 21307,
+      "control_customers": 21306,
+      "sent_mean": 1.422616511005773,
+      "control_mean": 0.6527893551112361,
+      "lift": 0.7698271558945368,
+      "ci_low": 0.4851397325684076,
+      "ci_high": 1.0545145792206658,
+      "p_value": 1.163814968225482e-07,
+      "p_adjusted": 3.491444904676446e-07,
+      "significant": true
+    },
+    {
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 21387,
+      "control_customers": 21306,
+      "sent_mean": 0.151400383410483,
+      "control_mean": 0.10616727682343002,
+      "lift": 0.045233106587052985,
+      "ci_low": 0.03889409535998813,
+      "ci_high": 0.051574342962213596,
+      "p_value": 3.1824031593349214e-44,
+      "p_adjusted": 1.5912015796674606e-43,
+      "significant": true
+    },
+    {
+      "email": "womens",
+      "metric": "conversion",
+      "sent_customers": 21387,
+      "control_customers": 21306,
+      "sent_mean": 0.008837144059475383,
+      "control_mean": 0.005726086548390125,
+      "lift": 0.003111057511085258,
+      "ci_low": 0.001501657131877008,
+      "ci_high": 0.004745471313672931,
+      "p_value": 0.00015710512910668448,
+      "p_adjusted": 0.00031421025821336897,
+      "significant": true
+    },
+    {
+      "email": "womens",
+      "metric": "spend",
+      "sent_customers": 21387,
+      "control_customers": 21306,
+      "sent_mean": 1.0772015710478329,
+      "control_mean": 0.6527893551112361,
+      "lift": 0.4244122159365967,
+      "ci_low": 0.1689567898837787,
+      "ci_high": 0.6798676419894147,
+      "p_value": 0.0011293971023632495,
+      "p_adjusted": 0.0011293971023632495,
+      "significant": true
+    }
+  ],
+  "minimum_detectable_visit_lift": 0.008356906282306937,
+  "choosing_k": [
+    {
+      "k": 2,
+      "silhouette": 0.332,
+      "inertia": 212414
+    },
+    {
+      "k": 3,
+      "silhouette": 0.311,
+      "inertia": 176105
+    },
+    {
+      "k": 4,
+      "silhouette": 0.296,
+      "inertia": 148021
+    },
+    {
+      "k": 5,
+      "silhouette": 0.338,
+      "inertia": 123298
+    },
+    {
+      "k": 6,
+      "silhouette": 0.342,
+      "inertia": 110198
+    },
+    {
+      "k": 7,
+      "silhouette": 0.341,
+      "inertia": 97449
+    },
+    {
+      "k": 8,
+      "silhouette": 0.353,
+      "inertia": 85766
+    }
+  ],
+  "segment_stability": 1.0,
+  "segments": [
+    {
+      "segment": "S1",
+      "customers": 9799,
+      "past_year_spend": 659.503,
+      "months_since_purchase": 3.169,
+      "bought_mens": 0.772,
+      "bought_womens": 0.77,
+      "new_customer": 0.854
+    },
+    {
+      "segment": "S2",
+      "customers": 15737,
+      "past_year_spend": 181.154,
+      "months_since_purchase": 6.193,
+      "bought_mens": 0.07,
+      "bought_womens": 1.0,
+      "new_customer": 0.0
+    },
+    {
+      "segment": "S3",
+      "customers": 14684,
+      "past_year_spend": 172.411,
+      "months_since_purchase": 5.988,
+      "bought_mens": 1.0,
+      "bought_womens": 0.0,
+      "new_customer": 0.0
+    },
+    {
+      "segment": "S4",
+      "customers": 11883,
+      "past_year_spend": 153.655,
+      "months_since_purchase": 6.385,
+      "bought_mens": 1.0,
+      "bought_womens": 0.0,
+      "new_customer": 1.0
+    },
+    {
+      "segment": "S5",
+      "customers": 11897,
+      "past_year_spend": 153.201,
+      "months_since_purchase": 6.437,
+      "bought_mens": 0.003,
+      "bought_womens": 1.0,
+      "new_customer": 1.0
+    }
+  ],
+  "segment_visit_lift": [
+    {
+      "segment": "S1",
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 3288,
+      "control_customers": 3222,
+      "sent_mean": 0.2630778588807786,
+      "control_mean": 0.14649286157666047,
+      "lift": 0.11658499730411814,
+      "ci_low": 0.09715308999182547,
+      "ci_high": 0.1359157201149147,
+      "p_value": 2.5224952079968236e-31,
+      "p_adjusted": 2.5224952079968237e-30,
+      "significant": true
+    },
+    {
+      "segment": "S1",
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 3289,
+      "control_customers": 3222,
+      "sent_mean": 0.20766190331407722,
+      "control_mean": 0.14649286157666047,
+      "lift": 0.061169041737416746,
+      "ci_low": 0.042668781863323534,
+      "ci_high": 0.0796245635775117,
+      "p_value": 1.046367726272023e-10,
+      "p_adjusted": 3.1391031788160693e-10,
+      "significant": true
+    },
+    {
+      "segment": "S2",
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 5257,
+      "control_customers": 5213,
+      "sent_mean": 0.20315769450256801,
+      "control_mean": 0.131785919815845,
+      "lift": 0.07137177468672301,
+      "ci_low": 0.057125118111015505,
+      "ci_high": 0.08559978400426084,
+      "p_value": 1.434009957641807e-22,
+      "p_adjusted": 7.170049788209035e-22,
+      "significant": true
+    },
+    {
+      "segment": "S2",
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 5267,
+      "control_customers": 5213,
+      "sent_mean": 0.20505031327131193,
+      "control_mean": 0.131785919815845,
+      "lift": 0.07326439345546693,
+      "ci_low": 0.05899607267509977,
+      "ci_high": 0.08751218143554776,
+      "p_value": 1.2956327644162678e-23,
+      "p_adjusted": 7.773796586497607e-23,
+      "significant": true
+    },
+    {
+      "segment": "S3",
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 4864,
+      "control_customers": 4917,
+      "sent_mean": 0.20538651315789475,
+      "control_mean": 0.12792353060809436,
+      "lift": 0.07746298254980039,
+      "ci_low": 0.06275574109228196,
+      "ci_high": 0.09216030818975392,
+      "p_value": 8.351383120261175e-25,
+      "p_adjusted": 5.845968184182822e-24,
+      "significant": true
+    },
+    {
+      "segment": "S3",
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 4903,
+      "control_customers": 4917,
+      "sent_mean": 0.1335916785641444,
+      "control_mean": 0.12792353060809436,
+      "lift": 0.005668147956050029,
+      "ci_low": -0.0076733811264207575,
+      "ci_high": 0.019012659215533113,
+      "p_value": 0.40481957167648,
+      "p_adjusted": 0.40481957167648,
+      "significant": false
+    },
+    {
+      "segment": "S4",
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 3937,
+      "control_customers": 4001,
+      "sent_mean": 0.11861823723647447,
+      "control_mean": 0.06248437890527368,
+      "lift": 0.056133858331200784,
+      "ci_low": 0.04358313315438635,
+      "ci_high": 0.06878059166066164,
+      "p_value": 2.698082677826022e-18,
+      "p_adjusted": 1.0792330711304088e-17,
+      "significant": true
+    },
+    {
+      "segment": "S4",
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 3945,
+      "control_customers": 4001,
+      "sent_mean": 0.0788339670468948,
+      "control_mean": 0.06248437890527368,
+      "lift": 0.016349588141621116,
+      "ci_low": 0.005083326952972356,
+      "ci_high": 0.027668447407723985,
+      "p_value": 0.004445717784057743,
+      "p_adjusted": 0.008891435568115487,
+      "significant": true
+    },
+    {
+      "segment": "S5",
+      "email": "mens",
+      "metric": "visit",
+      "sent_customers": 3961,
+      "control_customers": 3953,
+      "sent_mean": 0.12496844231254733,
+      "control_mean": 0.05666582342524665,
+      "lift": 0.06830261888730069,
+      "ci_low": 0.05576442197475352,
+      "ci_high": 0.08094190900610868,
+      "p_value": 4.055832778444423e-26,
+      "p_adjusted": 3.2446662227555386e-25,
+      "significant": true
+    },
+    {
+      "segment": "S5",
+      "email": "womens",
+      "metric": "visit",
+      "sent_customers": 3983,
+      "control_customers": 3953,
+      "sent_mean": 0.12779312076324378,
+      "control_mean": 0.05666582342524665,
+      "lift": 0.07112729733799714,
+      "ci_low": 0.05852984304569607,
+      "ci_high": 0.08382165561975602,
+      "p_value": 7.257496152952787e-28,
+      "p_adjusted": 6.531746537657508e-27,
+      "significant": true
+    }
+  ],
+  "targeting": {
+    "test_customers": 32000,
+    "visit": {
+      "average": {
+        "none": 0.1039,
+        "mens": 0.1786,
+        "womens": 0.1555,
+        "model": 0.1806,
+        "rule": 0.1822
+      },
+      "model_vs_mens_for_all": {
+        "gain": 0.0019,
+        "ci_low": -0.0026,
+        "ci_high": 0.0067
+      },
+      "rule_vs_mens_for_all": {
+        "gain": 0.0036,
+        "ci_low": -0.0036,
+        "ci_high": 0.0112
+      }
+    },
+    "spend": {
+      "average": {
+        "none": 0.6656,
+        "mens": 1.2808,
+        "womens": 1.1969,
+        "model": 1.3498,
+        "rule": 1.3734
+      },
+      "model_vs_mens_for_all": {
+        "gain": 0.069,
+        "ci_low": -0.0691,
+        "ci_high": 0.2218
+      },
+      "rule_vs_mens_for_all": {
+        "gain": 0.0926,
+        "ci_low": -0.1477,
+        "ci_high": 0.3464
+      }
+    },
+    "model_sends_womens_to": 0.2039,
+    "rule_sends_womens_to": 0.4496
+  }
+}
