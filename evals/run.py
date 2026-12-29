@@ -5,6 +5,8 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
+
 from lab.agent import REFUSAL, UNVERIFIED, ask, build, gemini, numbers
 
 HERE = Path(__file__).resolve().parent
@@ -24,7 +26,7 @@ def score(case: dict, answer: str, used: list[str]) -> dict:
     if case.get("refuse"):
         return {"refused": answer.strip() == REFUSAL}
     checks = {
-        "right_tool": case["tool"] in used,
+        "right_tool": bool(set(used) & set(np.atleast_1d(case["tool"]))),
         "right_numbers": all(contains_number(answer, n) for n in case["numbers"]),
         "verified": answer != UNVERIFIED,
     }
@@ -43,7 +45,7 @@ def main(pause: float = 15) -> int:
             answer, used, checks = f"ERROR: {error}", [], {"answered": False}
         rows.append({"question": case["question"], "answer": answer, "tools": used, "checks": checks})
         print("PASS" if all(checks.values()) else "FAIL", case["question"], checks, sep=" | ")
-        print("    ", used, answer)
+        print("    ", used, answer, flush=True)
         time.sleep(pause)  # the free tier allows only a few calls a minute
     passed = sum(all(r["checks"].values()) for r in rows)
     print(f"{passed}/{len(rows)} passed")

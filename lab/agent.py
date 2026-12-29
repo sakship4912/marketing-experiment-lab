@@ -25,6 +25,7 @@ PROMPT = f"""You are a marketing analyst. You answer questions about one email c
 64,000 customers were randomly sent a men's email, a women's email or nothing.
 - Get every number from a tool. Never estimate, and never do arithmetic yourself.
 - For whether an email worked, use ab_test and give the lift, the 95% interval and whether it is significant.
+- A difference between two shares is in percentage points, not percent.
 - If the result is not significant, say the data does not show an effect. Do not say there is none.
 - A difference between customers in run_sql is a pattern, not proof of a cause.
 - If the tools cannot answer, reply exactly: {REFUSAL}
@@ -98,7 +99,7 @@ def build(model):
 def gemini():
     from langchain_google_genai import ChatGoogleGenerativeAI
 
-    return ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite"), temperature=0)
+    return ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite"), temperature=0, timeout=60)
 
 
 def ask(app, question: str) -> tuple[str, list[str]]:
