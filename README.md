@@ -54,6 +54,22 @@ flowchart LR
 - **SQL safety:** one SELECT only, with file and network access turned off, and at most 50 rows.
 - **Evaluation:** [15 questions](evals/questions.json), 4 of which should be refused. Each is scored on the tool used, the numbers and the refusal.
 
+### Evaluation results
+
+Three runs on GitHub Actions, 29 December 2026, model `gemini-3.1-flash-lite`.
+
+| Run | Passed | Correct refusals |
+| --- | --- | --- |
+| 1 | 13/15 | 4/4 |
+| 2 (same agent) | 13/15 | 4/4 |
+| 3 (after the changes below) | 14/15 | 4/4 |
+
+The two misses in runs 1 and 2 were faults in the test, not in the answers. One question accepted only the segment tool when SQL gave the same figure, and one did not say whether it meant visits or spend. Both were corrected before run 3, so its score is not directly comparable.
+
+Reading the answers also showed a real mistake that the test had missed: a lift of 7.66 percentage points was written as "7.66%". The prompt now covers this, and the test checks for it.
+
+The miss that remains: asked whether the targeting model brings more visits, the agent gives the right conclusion and interval but leaves out the estimated gain of 0.19 points. Fifteen questions is a small set, so treat the score as a check, not a benchmark.
+
 ## Run it
 
 ```bash
